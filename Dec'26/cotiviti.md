@@ -41,11 +41,21 @@ How can you allow requests from specific origins?
 
 ### 9. What is `ConcurrentHashMap`?
 
-### 10. How do microservices communicate with each other?
+### 10. What are Transaction Propagation and Isolation in Spring?
+
+### 11. What are Spring Boot Starter Dependencies and how do they work internally?
+
+### 12. What is `Feign Client` and how does it work?
+
+### 13. What is the difference between CrudRepository and JpaRepository?
+
+### 14. What is the difference between ApplicationContext and BeanFactory?
+
+### 15. How do microservices communicate with each other?
 
 What are the different synchronous and asynchronous communication mechanisms?
 
-### 11. How do you handle failures in microservices?
+### 16. How do you handle failures in microservices?
 
 Suppose Service 1 calls Service 2, and Service 2 calls Service 3 to complete a task.
 
